@@ -8,6 +8,8 @@ Issue #1156: Stream Withdrawal Precision Bug
 
 from decimal import Decimal, getcontext
 
+import utils.transport
+import utils.session
 # Set high precision for decimal calculations
 getcontext().prec = 28
 
